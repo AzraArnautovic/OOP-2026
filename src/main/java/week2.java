@@ -171,8 +171,7 @@ public class week2 {
         }
         return result;
     }
-    //Implement a method sumDigits(int n) that returns the sum of the digits of a number.
-    //Example: sumDigits(987) → 24
+    //Implement a method sumDigits(int n) that returns the sum of the digits of a number. Example: sumDigits(987) → 24
     public static int sumDigits(int n){
        int sum=0;
        while(n> 0){
