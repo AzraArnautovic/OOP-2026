@@ -1,3 +1,5 @@
+package week2;
+
 public class week2 {
 //Write a method fizzBuzz() that receives 2 parameters x and y that prints numbers from x to y, but:
 //If the number is divisible by 3, print "Fizz".
